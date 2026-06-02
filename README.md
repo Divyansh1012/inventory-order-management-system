@@ -7,6 +7,18 @@ A simplified full-stack application for managing **products, customers, orders, 
 - **Database:** PostgreSQL
 - **Orchestration:** Docker + Docker Compose
 
+## Live Demo
+
+| Resource | Link |
+|---|---|
+| Live App (Frontend) | https://inventory-order-management-system-sable.vercel.app |
+| Backend API | https://inventory-order-management-system-1-glev.onrender.com |
+| GitHub Repository | https://github.com/Divyansh1012/inventory-order-management-system |
+| Docker Image (Backend) | https://hub.docker.com/r/divyansh1012/inventory-backend |
+| Docker Image (Frontend) | https://hub.docker.com/r/divyansh1012/inventory-frontend |
+
+> **Note:** The backend is hosted on Render's free tier, which spins down after inactivity. The first request after a period of inactivity may take up to ~50 seconds to wake the server.
+
 ---
 
 ## Features & Business Rules
